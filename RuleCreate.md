@@ -3,7 +3,8 @@
   - `RuleEdit` most be set
   - `RuleEdit.isTmpRule` must be true || false
 
-## Render
+## Outline
 
+- Render
   - `<Rule />`
   - `<Criteria />`
